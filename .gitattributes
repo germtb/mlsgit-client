@@ -1,0 +1,5 @@
+* filter=mlsgit diff=mlsgit merge=mlsgit
+.gitattributes -filter !diff !merge
+.gitignore -filter !diff !merge
+**/.gitattributes -filter !diff !merge
+**/.gitignore -filter !diff !merge

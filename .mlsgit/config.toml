@@ -1,0 +1,4 @@
+version = 1
+group_id = "K3a3GtLRLRdrBZFApENl7A=="
+cipher_suite = 1
+compaction_threshold = 50
