@@ -1,0 +1,7 @@
+.git/mlsgit/
+node_modules/
+dist/
+dist-electron/
+.DS_Store
+.mlsgit/pending/
+.mlsgit/welcome/

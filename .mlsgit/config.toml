@@ -1,0 +1,5 @@
+version = 1
+group_id = "ZxokXFMI6gwmi3n1kaEAwQ=="
+cipher_suite = 1
+compaction_threshold = 50
+genesis_oid = "a8b92a2c0e446a9abe75a8beafdd70b8b65123f9"
