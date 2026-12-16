@@ -1,0 +1,5 @@
+version = 2
+group_id = "ErCjfbqowm0bJnqRLvsa0A=="
+cipher_suite = 77
+compaction_threshold = 50
+genesis_oid = "a235d2bacf5acf4f0a0a5acee7d94c4deabe47f5"
